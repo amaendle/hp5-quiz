@@ -1,0 +1,29 @@
+{
+  "question": "Welche Farbe hat der Himmel?",
+  "answers": [
+    {
+      "text": "Blau",
+      "correct": true
+    },
+    {
+      "text": "Grün",
+      "correct": false
+    },
+    {
+      "text": "Rot",
+      "correct": false
+    }
+  ],
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100,
+      "feedback": "Deine Punktzahl: @score von @total"
+    }
+  ],
+  "behaviour": {
+    "enableRetry": true,
+    "enableSolutionsButton": true,
+    "autoCheck": false
+  }
+}
