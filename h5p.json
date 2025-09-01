@@ -1,0 +1,14 @@
+{
+  "title": "Mein erstes Quiz",
+  "language": "de",
+  "mainLibrary": "H5P.MultiChoice",
+  "embedTypes": ["div"],
+  "license": "U",
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.MultiChoice",
+      "majorVersion": 1,
+      "minorVersion": 14
+    }
+  ]
+}
